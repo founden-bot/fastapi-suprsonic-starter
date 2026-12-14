@@ -18,13 +18,15 @@ curl -X POST http://localhost:8080/research -H "Content-Type: application/json" 
 
 | Capability | Suprsonic Rate | Typical Separate Vendor | Savings |
 |---|---|---|---|
-| Fast HTML Scrape (`/v1/scrape`, `mode: "fast"`) | **$1.00 / 1,000** | Firecrawl ($16.00 / 1,000) | **93.8% less** |
-| Headless JS Scrape (`/v1/scrape`, `mode: "js"`) | **$5.00 / 1,000** | ScrapingBee / Firecrawl JS ($16-$25 / 1,000) | **69%-80% less** |
-| Google SERP (`/v1/search`, `mode: "serp"`) | **$3.00 / 1,000** | SerpAPI ($15.00 / 1,000) | **80.0% less** |
-| Google Maps (`/v1/search`, `vertical: "maps"`) | **$6.00 / 1,000** | Outscraper / Google Places ($17-$32 / 1,000) | **65%-81% less** |
-| Site Tech-Stack Intel (`/v1/sites/intel`) | **$2.00 / 1,000** | BuiltWith ($14.90 / 1,000) | **86.6% less** |
-| Email Verification (`/v1/emails/verify`) | **$6.00 / 1,000** | ZeroBounce ($9.90 / 1,000) | **39.4% less** |
-| Company Enrichment (`/v1/companies/find`) | **$10.00 / 1,000** | People Data Labs ($100.00 / 1,000) | **90.0% less** |
+| Fast HTML Scrape (`/v1/scrape`, `mode: "fast"`) | **$1.00 / 1,000** | Separate scraping API | No monthly minimum |
+| Headless JS Scrape (`/v1/scrape`, `mode: "js"`) | **$5.00 / 1,000** | Separate scraping API | No monthly minimum |
+| Google SERP (`/v1/search`, `mode: "serp"`) | **$3.00 / 1,000** | SerpAPI ($15.00 / 1,000 on its Developer plan, 5,000 a month) | **80% less at that volume** |
+| Google Maps (`/v1/search`, `vertical: "maps"`) | **$6.00 / 1,000** | Separate maps data API | Same key and balance |
+| Site Tech-Stack Intel (`/v1/sites/intel`) | **$2.00 / 1,000** | BuiltWith ($14.90 / 1,000 on API Starter, 10,000 a month) | **86.6% less at that volume** |
+| Email Verification (`/v1/emails/verify`) | **$6.00 / 1,000** | Separate email verifier | Failed checks cost $0 |
+| Company Enrichment (`/v1/companies/find`) | **$10.00 / 1,000** | People Data Labs ($100.00 / 1,000 on its Pro plan, 1,000 a month) | **90% less at that volume** |
+
+Prices compared are each vendor's own published price on the plan named, at the monthly volume that plan includes (read 8 Dec 2026); their larger plans cost less per 1,000. Suprsonic is not affiliated with or endorsed by the vendors named here; their names are trademarks of their owners.
 
 ### Prepaid Credit Packs (No Recurring Seat Fees, Credits Never Expire)
 - **Free Sandbox:** 100 free credits on signup at [suprsonic.ai/app/api](https://suprsonic.ai/app/api) (no card required)
