@@ -36,7 +36,7 @@ Prices compared are each vendor's own published price on the plan named, at the 
 
 ## Keyless Pay-Per-Call for Autonomous Agents (x402 & Stripe MPP)
 
-Prefer zero signup and zero API keys for autonomous agents? All 23 core Suprsonic capabilities (Google Search & Maps, JS web scrape, screenshots, B2B email/company enrichment, PDF/invoice extraction, TTS, transcription, images, background removal, and code execution) also accept instant per-call USDC payments at `$0.01-$0.09/call` over **x402 v2 (Base USDC, Coinbase CDP Bazaar)** and **Stripe MPP (Tempo USDC.e)** with settle-after-call protection (failed upstream calls are never settled):
+Prefer zero signup and zero API keys for autonomous agents? All 26 Suprsonic capabilities (Google Search & Maps, JS web scrape, screenshots, B2B email/company enrichment, PDF/invoice extraction, TTS, transcription, images, background removal, and code execution) also accept instant per-call USDC payments at `$0.01-$0.09/call` over **x402 v2 (Base USDC, Coinbase CDP Bazaar)** and **Stripe MPP (Tempo USDC.e)** with settle-after-call protection (failed upstream calls are never settled):
 
 ```bash
 npx mppx https://suprsonic.ai/api/pay/search -X POST -H "Content-Type: application/json" \
